@@ -1,0 +1,10 @@
+customer_id,name,email,city,order_amount,has_missing_values,missing_columns
+1001,Aarav,aarav@example.com,Hyderabad,1200,false,
+1002,Diya,,Bengaluru,950,true,email
+1003,Kabir,kabir@example.com,,1400,true,city
+1004,Meera,meera@example.com,Chennai,,true,order_amount
+1005,Rohan,rohan@example.com,Pune,1100,false,
+1006,,nisha@example.com,Mumbai,,true,name|order_amount
+1007,Ishaan,ishaan@example.com,Delhi,0,false,
+1008,Anaya,anaya@example.com,Hyderabad,1600,false,
+1009,Vihaan,vihaan@example.com,Kolkata,850,false,

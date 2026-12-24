@@ -1,0 +1,13 @@
+customer_id,name,email,city,order_amount
+1001,Aarav,aarav@example.com,Hyderabad,1200
+1002,Diya,,Bengaluru,950
+1003,Kabir,kabir@example.com,,1400
+1001,Aarav,aarav@example.com,Hyderabad,1200
+1004,Meera,meera@example.com,Chennai,
+1005,Rohan,rohan@example.com,Pune,1100
+1002,Diya,,Bengaluru,950
+1006,,nisha@example.com,Mumbai,
+1007,Ishaan,ishaan@example.com,Delhi,0
+1008,Anaya,anaya@example.com,Hyderabad,1600
+1004,Meera,meera@example.com,Chennai,
+1009,Vihaan,vihaan@example.com,Kolkata,850

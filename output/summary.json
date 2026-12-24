@@ -1,0 +1,16 @@
+{
+  "processed_at": "2026-12-24T13:27:45+05:30",
+  "input_file": "sample.csv",
+  "rows_before": 12,
+  "rows_after": 9,
+  "duplicates_removed": 3,
+  "rows_with_missing_values": 4,
+  "missing_cells": 5,
+  "missing_by_column": {
+    "customer_id": 0,
+    "name": 1,
+    "email": 1,
+    "city": 1,
+    "order_amount": 2
+  }
+}
